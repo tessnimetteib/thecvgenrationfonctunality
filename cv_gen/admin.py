@@ -27,8 +27,8 @@ class EducationAdmin(admin.ModelAdmin):
 
 @admin.register(Skill)
 class SkillAdmin(admin.ModelAdmin):
-    list_display = ('skill_name', 'category', 'proficiency_level')
-    list_filter = ('category', 'proficiency_level')
+    list_display = ('skill_name', 'cv_document', 'category', 'proficiency_level')
+    list_filter = ('category', 'proficiency_level', 'cv_document')
     search_fields = ('skill_name',)
 
 @admin.register(KnowledgeBase)
